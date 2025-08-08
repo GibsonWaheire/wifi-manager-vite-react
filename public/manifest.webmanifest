@@ -1,0 +1,14 @@
+{
+  "name": "SkyLink Wi‑Fi Manager",
+  "short_name": "SkyLink",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "description": "Captive Portal and Admin Dashboard demo UI built with React + Tailwind.",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
+
+
